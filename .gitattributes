@@ -1,3 +1,8 @@
 # Preserve recorded evidence bytes and their hashes across Windows/Linux checkouts.
 reports/extraction/** -text whitespace=cr-at-eol
 data/extraction/*.jsonl -text whitespace=cr-at-eol
+
+# Recorded HTML reports and the built dashboard should not count towards the language
+# statistics shown on GitHub.
+reports/**/*.html linguist-generated
+dashboard/dist/** linguist-generated
