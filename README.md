@@ -183,7 +183,8 @@ python -m pytest -q
 The test-generation and RAG commands use `--report PATH.json` for optional JSON
 exports. Software tests and model-quality scores are separate. The deterministic
 RAG benchmark now answers all 41 answerable cases and abstains on all 15
-unanswerable cases while preserving 89.0% required-phrase coverage. Its transparent
+unanswerable cases with 93.5% required-phrase coverage (89.0% before multi-part
+questions reserved evidence per clause; see [reports/rag-multipart](reports/rag-multipart/README.md)). Its transparent
 answer-type and conflict checks remain lexical heuristics; they cannot establish
 semantic completeness for arbitrary paraphrases without a stronger inference model.
 
