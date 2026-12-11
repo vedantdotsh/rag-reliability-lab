@@ -1,0 +1,10 @@
+# Branch tests/test_answering.py run against main 9b90100 src (the _related import removed because main lacks it)
+FAILED tests/test_answering.py::AnsweringTests::test_abstains_when_an_entire_clause_is_absent
+FAILED tests/test_answering.py::AnsweringTests::test_inflection_matching_does_not_conflate_unrelated_words
+FAILED tests/test_answering.py::AnsweringTests::test_known_gap_frequency_paraphrase_needs_semantics
+FAILED tests/test_answering.py::AnsweringTests::test_multi_part_matches_paraphrased_inflections
+FAILED tests/test_answering.py::AnsweringTests::test_multi_part_question_keeps_evidence_for_each_part
+FAILED tests/test_answering.py::AnsweringTests::test_one_duration_cannot_answer_two_duration_parts
+FAILED tests/test_answering.py::AnsweringTests::test_part_evidence_must_support_that_part_not_just_overlap
+FAILED tests/test_answering.py::AnsweringTests::test_parts_beyond_the_sentence_cap_are_still_validated
+8 failed, 20 passed in 0.08s

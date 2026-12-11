@@ -1,0 +1,32 @@
+Evaluated 56 golden cases
+
+hit_rate_at_3                 1.0000
+mean_reciprocal_rank          0.9878
+source_recall_at_3            1.0000
+required_phrase_coverage      0.9350
+faithfulness                  1.0000
+citation_correctness          1.0000
+answerable_response_rate      1.0000
+unanswerable_abstention_rate  1.0000
+p95_latency_ms                0.9379
+
+Quality gate: PASS
+  PASS hit_rate_at_3=1.0000 >= 1.0000
+  PASS mean_reciprocal_rank=0.9878 >= 0.9000
+  PASS source_recall_at_3=1.0000 >= 0.9000
+  PASS required_phrase_coverage=0.9350 >= 0.8500
+  PASS faithfulness=1.0000 >= 1.0000
+  PASS citation_correctness=1.0000 >= 1.0000
+  PASS answerable_response_rate=1.0000 >= 1.0000
+  PASS unanswerable_abstention_rate=1.0000 >= 1.0000
+  PASS p95_latency_ms=0.9379 <= 50.0000
+
+Cases needing review (6):
+  export-page-correction: Required phrases missing: ZIP file
+  enterprise-sev1-support: Required phrases missing: within 15 minutes
+  sso-export-owner: Required phrases missing: Settings, Security, then Single sign-on
+  backup-export-retention: Required phrases missing: 35 days
+  multi-admin-sso-export: Required phrases missing: Admins manage members and integrations.
+  multi-severity-support-targets: Required phrases missing: A Severity 1 incident is a complete production outage or confirmed data exposure affecting multiple customers.
+
+JSON saved: reports/rag-multipart/after.json

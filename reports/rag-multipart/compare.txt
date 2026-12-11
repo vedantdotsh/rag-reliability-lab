@@ -1,0 +1,16 @@
+Baseline: /home/factory-user/repos/rag-reliability-lab/reports/rag-multipart/before.json (bm25/extractive)
+PASS /home/factory-user/repos/rag-reliability-lab/reports/rag-multipart/after.json (bm25/extractive)
+  PASS hit_rate_at_3: baseline 1.0000 candidate 1.0000 delta +0.0000
+  PASS mean_reciprocal_rank: baseline 0.9878 candidate 0.9878 delta +0.0000
+  PASS source_recall_at_3: baseline 1.0000 candidate 1.0000 delta +0.0000
+  PASS required_phrase_coverage: baseline 0.8902 candidate 0.9350 delta +0.0447
+  PASS faithfulness: baseline 1.0000 candidate 1.0000 delta +0.0000
+  PASS citation_correctness: baseline 1.0000 candidate 1.0000 delta +0.0000
+  PASS answerable_response_rate: baseline 1.0000 candidate 1.0000 delta +0.0000
+  PASS unanswerable_abstention_rate: baseline 1.0000 candidate 1.0000 delta +0.0000
+  case export-and-recovery: gained phrases: expires after 24 hours
+  case api-owner-sso-rate: gained phrases: An organization owner enables SSO; gained citations: sso-setup
+  case multi-admin-sso-export: gained phrases: The identity provider metadata URL and verified company domain are required before activation.; lost citations: roles-permissions; gained citations: sso-setup
+  case multi-billing-logs: gained phrases: Paid plans can be billed monthly or annually.; gained citations: billing-cycle
+Latency is checked by evaluate --gate, not by the regression comparison.
+compare exit=0
